@@ -20,6 +20,9 @@ env/
 .DS_Store
 Thumbs.db
 
+# Outputs
+demo_output.txt
+
 # ======================
 # Editors / IDEs
 # ======================
